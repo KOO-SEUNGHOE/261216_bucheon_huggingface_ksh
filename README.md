@@ -109,7 +109,13 @@ flowchart TD
 
 ## 실행 화면
 
-![실행 화면](images/screenshot.png)
+**🔍 몽타주 공개 모드** — 질문 7개째, 몽타주 선명도 44%
+
+![몽타주 공개 모드](images/screenshot.png)
+
+**💡 연상 힌트 모드** — 정답 공개와 힌트 5단계 다시 보기
+
+![연상 힌트 모드](images/result.png)
 
 ## 사용 모델
 
